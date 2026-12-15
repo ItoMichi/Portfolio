@@ -3,7 +3,7 @@
 ゲームプログラマー志望の制作作品一覧です。
 
 ## 制作作品
-
+[1分で見れる作品紹介動画を視聴する（YouTube）](https://youtu.be/B80YrDurEVo)
 ### Bomb!
 
 爆発を利用した高速移動と攻撃を特徴とする3Dアクションゲームです。
@@ -14,6 +14,8 @@
 
 [作品ページ](https://github.com/ItoMichi/Bomb-.git)
 
+プレイ動画
+[プレイ動画を視聴する（YouTube）](https://youtu.be/BXRXOWnCP5g)
 ---
 
 ### ECHO
@@ -26,6 +28,8 @@
 
 [作品ページ](https://github.com/ItoMichi/ECHO.git)
 
+プレイ動画
+[プレイ動画を視聴する（YouTube）](https://youtu.be/HCa3Ivp17SM)
 ---
 
 ### Character Lab
@@ -38,6 +42,8 @@
 
 [作品ページ](https://github.com/ItoMichi/CharacterLab.git)
 
+プレイ動画
+[プレイ動画を視聴する（YouTube）](https://youtu.be/0IgL5-peiFQ)
 ---
 
 ### Garbaging
@@ -50,6 +56,8 @@
 
 [作品ページ](https://github.com/ItoMichi/Garbaging.git)
 
+プレイ動画
+[プレイ動画を視聴する（YouTube）](https://youtu.be/1bJhFX7PqQg)
 ---
 
 ## 作品の閲覧・実行について
